@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCROLL VIDÉO</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .app {
+      height: 100vh;
+      width: 100%;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+    }
+
+    .video-card {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      scroll-snap-align: start;
+      background: linear-gradient(135deg, #111, #333);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .video-card video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 18px;
+      font-size: 22px;
+      font-weight: bold;
+      z-index: 5;
+    }
+
+    .logo span {
+      color: #00e5ff;
+    }
+
+    .info {
+      position: absolute;
+      bottom: 30px;
+      left: 18px;
+      right: 80px;
+      z-index: 5;
+      text-shadow: 0 2px 5px #000;
+    }
+
+    .info h2 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .info p {
+      font-size: 15px;
+    }
+
+    .actions {
+      position: absolute;
+      right: 15px;
+      bottom: 90px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      z-index: 5;
+    }
+
+    .action {
+      text-align: center;
+      font-size: 28px;
+    }
+
+    .action small {
+      display: block;
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    .top {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      z-index: 5;
+      background: rgba(0,0,0,.5);
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <section class="video-card">
+
+    <div class="logo">SCROLL <span>VIDÉO</span></div>
+
+    <div class="top">DÉFILE. REGARDE. PROFITE.</div>
+
+    <video controls loop muted playsinline
+      poster="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80">
+      <source src="https://cdn.coverr.co/videos/coverr-a-woman-walking-in-the-city-1577/1080p.mp4" type="video/mp4">
+    </video>
+
+    <div class="info">
+      <h2>Bienvenue sur SCROLL VIDÉO</h2>
+      <p>Découvre des vidéos courtes et divertissantes.</p>
+    </div>
+
+    <div class="actions">
+      <div class="action">❤️<small>J'aime</small></div>
+      <div class="action">💬<small>Commenter</small></div>
+      <div class="action">↗️<small>Partager</small></div>
+    </div>
+
+  </section>
+
+
+  <section class="video-card">
+
+    <div class="logo">SCROLL <span>VIDÉO</span></div>
+
+    <video controls loop muted playsinline
+      poster="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80">
+      <source src="https://cdn.coverr.co/videos/coverr-man-playing-the-guitar-1574/1080p.mp4" type="video/mp4">
+    </video>
+
+    <div class="info">
+      <h2>Musique 🎵</h2>
+      <p>Regarde et découvre de nouveaux contenus.</p>
+    </div>
+
+    <div class="actions">
+      <div class="action">❤️<small>J'aime</small></div>
+      <div class="action">💬<small>Commenter</small></div>
+      <div class="action">↗️<small>Partager</small></div>
+    </div>
+
+  </section>
+
+
+  <section class="video-card">
+
+    <div class="logo">SCROLL <span>VIDÉO</span></div>
+
+    <video controls loop muted playsinline
+      poster="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80">
+      <source src="https://cdn.coverr.co/videos/coverr-a-woman-dancing-1573/1080p.mp4" type="video/mp4">
+    </video>
+
+    <div class="info">
+      <h2>Divertissement 🔥</h2>
+      <p>Fais défiler pour regarder la prochaine vidéo.</p>
+    </div>
+
+    <div class="actions">
+      <div class="action">❤️<small>J'aime</small></div>
+      <div class="action">💬<small>Commenter</small></div>
+      <div class="action">↗️<small>Partager</small></div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
